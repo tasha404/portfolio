@@ -27,7 +27,7 @@ const categories = [
   },
   {
     label: "Mobile",
-    items: ["Flutter", "Kotlin", "Dart", "Java", "Android Studio", "Expo Go"],
+    items: ["Flutter", "Swift","Kotlin", "Dart", "Java", "Android Studio", "Expo Go"],
     style: { left: "4%", top: "240px", width: "220px", transform: "rotate(2.1deg)", zIndex: 6 },
     pin: null,
     bg: "#fbf6ef",

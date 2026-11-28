@@ -2,7 +2,7 @@ import { useEffect, useRef, useCallback } from "react";
 import {
   SiOpencv, SiJavascript, SiCss, SiReact, SiHtml5,
   SiFirebase, SiOpenai, SiCplusplus, SiRaspberrypi,
-  SiFlutter, SiKotlin, SiAndroidstudio, SiPython,
+  SiFlutter, SiKotlin, SiAndroidstudio, SiPython, SiSwift,
 } from "react-icons/si";
 
 const projects = [
@@ -65,6 +65,17 @@ const projects = [
       { icon: <SiFirebase />, name: "Firebase" },
       { icon: <SiReact />, name: "React" },
       { icon: <SiJavascript />, name: "JS" },
+    ],
+  },
+  {
+    title: "Margin",
+    description: "An article publishing platform that u can write blogs and read others' blogs, with a clean and minimalistic design for a distraction-free reading experience.",
+    image: "/images/margin.png",
+    status: "ONGOING",
+    accentColor: "#d4956a",
+    thumbnail: { bg: "linear-gradient(135deg, #f0e0c8 0%, #e4ccaa 60%, #d4b080 100%)", label: "android game" },
+    tech: [
+      { icon: <SiSwift />, name: "Swift" },
     ],
   },  
   {
