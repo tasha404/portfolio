@@ -12,7 +12,7 @@ export default function Hero() {
           a job.
         </h1>
         <p className="hero-sub">
-          AI systems, web &amp; mobile development, real-time
+          AI systems, web &amp; mobile and ios development, real-time
           technologies — made with care, one project at a time.
         </p>
         <a href="#projects" className="hero-cta">
